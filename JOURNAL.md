@@ -3,10 +3,11 @@ title: "Shah65"
 github: "https://github.com/shahalthamas/Shah65"
 description: "A custom 65% minimalist keyboard using RP2040"
 created_at: "2026-11-22"
-total_time: "5h 12m"
+total_time: "6h 30m"
 ---
 
 # November 23, 2026: Schematic
+<!-- fabricate:entry 3733 -->
 
 I wanted to make a compact keyboard, for utility as well as aesthetics...
 <br>
@@ -24,7 +25,8 @@ Did a quick Self-Sanity check and everything seemed correct. And then polished i
 
 **Total time spent: 1h 30m**
 
-# November 23, 2026: PCB routing
+# November 23, 2026 (entry 2): PCB routing
+<!-- fabricate:entry 3734 -->
 
 Once the schematic was done and ready, I moved forward with the PCB design
 <br>
@@ -41,6 +43,7 @@ After doing a DRC, I got a couple of silkscreen error, but other than that every
 **Total time spent: 1h 24m**
 
 # November 24, 2026: CADDING
+<!-- fabricate:entry 3830 -->
 
 I am comfortable using Blender, than Fusion or Onshape, as i have been practicing animations, 3d models on Blender since the start. I noticed that Hack Club doesn't support Blender anymore, Well I have been practicing on Onshape..., So if you could accept this one time ?
 <br>
@@ -61,3 +64,12 @@ This is a lock and click in design, as I wanted to avoid using screws, hence a l
 ![](https://fabricate.hackclub-assets.com/6915252c316e0da8f16e1f779bdb55b15ce28a0fd9eb1269e55c4ba3994f8cd1/video-mp4/animation.mp4)
 
 **Total time spent: 2h 18m**
+
+# December 4, 2026: Edits done as per the past reviwer
+<!-- fabricate:entry 4632 -->
+
+From the mesh files of blender i made the solid part in fusion and uploaded those step files and as well as the fusion files while retaining the blender files as they are the main source. The full assembly STEP has also been pushed to the repo. The BOM has been modified and finally the readme has also been updated as said by the reviwer
+
+![](https://fabricate.hackclub-assets.com/ddcbfb8b905d064ec8ddc52350144968a0c1d96433b8704786fead47b70aed23/image-png/image.png)
+
+**Total time spent: 1h 18m**
