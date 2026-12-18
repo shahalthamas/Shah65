@@ -3,7 +3,7 @@ title: "Shah65"
 github: "https://github.com/shahalthamas/Shah65"
 description: "A custom 65% minimalist keyboard using RP2040"
 created_at: "2026-11-22"
-total_time: "6h 30m"
+total_time: "6h 36m"
 ---
 
 # November 23, 2026: Schematic
@@ -73,3 +73,17 @@ From the mesh files of blender i made the solid part in fusion and uploaded thos
 ![](https://fabricate.hackclub-assets.com/ddcbfb8b905d064ec8ddc52350144968a0c1d96433b8704786fead47b70aed23/image-png/image.png)
 
 **Total time spent: 1h 18m**
+
+# December 18, 2026: Update
+<!-- fabricate:entry 6735 -->
+
+As per the last reviwer request:
+
+1. I have updated the readme with the full assembled cad image
+![](https://fabricate.hackclub-assets.com/21c4a2d680a7052363f886493f3b8a1cde2b27e8f23076a1150b30c522a91e47/image-png/image.png)
+
+2. Added a custom firmware function `Win+L` to lock my computer for quick privacy
+
+3. Checked UKCA and it satisfys
+
+**Total time spent: 6m**
