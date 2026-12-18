@@ -1,4 +1,4 @@
-![Shah65](/img/Screenshot%202026-11-23%20043500.png)
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/25ffff90-75b9-44c6-939b-9c4fd1c745cb" />![Shah65](/img/Screenshot%202026-11-23%20043500.png)
 
 ## Shah65
 A custom 65% compact, minimalist, aesthetic & cute mechanical keyboard, Uses RP2040 as the MCU and Kalih Hot-swapable sockets.
@@ -33,7 +33,7 @@ The plate locate the switches and the top and bottom case lock together with sna
 - [Fusion derived from Blender files](fusion/)
 
 ## Assembly screenshot
-[Full view](img/Shah65-Fusion-STEP-reference.png)
+<img width="1672" height="941" alt="9bdf4878-26cc-44a0-a75b-3b1c8b9a46c3" src="https://github.com/user-attachments/assets/5528923b-b98a-412d-bb60-c969177c276a" />
 
 ### Schematic
 
