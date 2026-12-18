@@ -1,5 +1,3 @@
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/25ffff90-75b9-44c6-939b-9c4fd1c745cb" />![Shah65](/img/Screenshot%202026-11-23%20043500.png)
-
 ## Shah65
 A custom 65% compact, minimalist, aesthetic & cute mechanical keyboard, Uses RP2040 as the MCU and Kalih Hot-swapable sockets.
 
