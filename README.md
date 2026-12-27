@@ -59,14 +59,16 @@ The firmware source is in [`Firmware/code.py`](Firmware/code.py).
 
 ### BOM
 
-| PART | TYPE | QUANTITY | UNIT PRICE (USD) | LINE TOTAL (USD) | LINK | VENDOR | Funding | Notes |
-|---|---|---:|---:|---:|---|---|---|---|
-| Shah65_v2_Y4 | PCBA | 2 | $49.52 | $99.04 | [JLCPCB](https://jlcpcb.com/) | JLCPCB | Grant | SMT026112263954-138...; assemble bottom side; shipping excluded. |
-| Akko Botany Switch Pack (45) | Part | 2 | $12.94 | $25.88 | [Stackskb](https://stackskb.com/store/akko-botany-switch-pack-of-45/) | Stackskb | Already own | INR converted at 1 INR = $0.01079 (2026-11-20). |
-| Sikakeyb Doubleshot PBT Keycaps (Two Tone White and Green) | Part | 1 | $23.74 | $23.74 | [Stackskb](https://stackskb.com/store/sikakeyb-doubleshot-pbt-keycaps-two-tone-white-and-green/) | Stackskb | Grant | INR converted at 1 INR = $0.01079 (2026-11-20). |
-| Shipping | Shipping | 1 | $2.00 | $2.00 |  | Stackskb | Grant | |
-| **Total** |  |  |  | **$150.66** |  |  |  |  |
-| **Grant total** |  |  |  | **$124.78** |  |  |  |  |
+| PART | TYPE | QUANTITY | UNIT PRICE (USD) | UNIT PRICE (INR) | LINE TOTAL (USD) | LINE TOTAL (INR) | LINK | VENDOR | FUNDING | NOTES |
+|---|---|---:|---:|---:|---:|---:|---|---|---|---|
+| Shah65_v2_Y4 | PCBA | 2 | $49.52 | ₹4,599.91 | $99.04 | ₹9,199.83 | [JLCPCB PCBA](https://jlcpcb.com/pcb-assembly) | JLCPCB | Grant | Existing estimate; assemble bottom side; shipping excluded. |
+| Akko Botany Switches (Pack of 45) | Part | 2 | $12.91 | ₹1,199.00 | $25.82 | ₹2,398.00 | [Akko Botany switches](https://stackskb.com/store/akko-botany-switch-pack-of-45/) | Stackskb | Already own | Listing price includes GST. |
+| Sikakeyb Doubleshot PBT Keycaps (Two-Tone White and Green) | Part | 1 | $23.67 | ₹2,199.00 | $23.67 | ₹2,199.00 | [Sikakeyb keycaps](https://stackskb.com/store/sikakeyb-doubleshot-pbt-keycaps-two-tone-white-and-green/) | Stackskb | Grant | Listing price includes GST. |
+| Shipping | Shipping | 1 | $2.00 | ₹185.78 | $2.00 | ₹185.78 |  | Stackskb | Grant | Existing estimate. |
+| **Total** |  |  |  |  | **$150.53** | **₹13,982.61** |  |  |  |  |
+| **Grant total** |  |  |  |  | **$124.71** | **₹11,584.61** |  |  |  |  |
+
+USD conversions use an exchange rate of $1 = ₹92.89 (2026-12-24). The JLCPCB PCBA price is the existing estimate, not a confirmed quote.
 
 Download the [BOM as CSV](BOM.csv).
 
