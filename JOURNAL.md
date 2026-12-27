@@ -3,7 +3,7 @@ title: "Shah65"
 github: "https://github.com/shahalthamas/Shah65"
 description: "A custom 65% minimalist keyboard using RP2040"
 created_at: "2026-11-22"
-total_time: "6h 36m"
+total_time: "7h"
 ---
 
 # November 23, 2026: Schematic
@@ -87,3 +87,19 @@ As per the last reviwer request:
 3. Checked UKCA and it satisfys
 
 **Total time spent: 6m**
+
+# December 27, 2026: Updates
+<!-- fabricate:entry 8012 -->
+
+As per the lastest and the first reviewer, I have made the following changes:
+
+- Regarding the Assembly picture, well my system is running i5 10gen with no discreate gpu and 8gb RAM, so fusion is really laggy, having detailled renders makes my laptop overheat and potentially shutting down, safety protocol lamo... So at the moment i can't really modify the CAD. And I managed to have key switches there already so its just the keycaps, if you could excuse this one time. I am planning to switch to onshape but until that i am using fusion.
+- The BOM, well it looked kinda messy hence I fixed it up as per the reviewers request.
+- Regarding the time, I believe Fabricate is project quality basis rather hourly basis, currently having one of the Orgs to check on that. As its mentioned in the Docs that time spent is an estimate and that it really doesnt matter but what matters is the quality. 
+
+![](https://fabricate.hackclub-assets.com/547ac5726fbd55a4bb704617eb29e622ce00efdd7d37480d323b03e3b566d9a6/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/ed02f7871bfd55c3a92ef77e9356226a093642e79166ad1cea9e1041893f6194/image-png/image.png)
+
+Hacky Holidays !
+
+**Total time spent: 24m**
