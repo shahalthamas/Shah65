@@ -3,7 +3,7 @@ title: "Shah65"
 github: "https://github.com/shahalthamas/Shah65"
 description: "A custom 65% minimalist keyboard using RP2040"
 created_at: "2026-11-22"
-total_time: "7h"
+total_time: "8h"
 ---
 
 # November 23, 2026: Schematic
@@ -103,3 +103,20 @@ As per the lastest and the first reviewer, I have made the following changes:
 Hacky Holidays !
 
 **Total time spent: 24m**
+
+# December 28, 2026: Re-placing Key Switches Footprint manually
+<!-- fabricate:entry 8114 -->
+
+As per the reviewers changes, I redid the placing of key-switches footprint in PCB editor (KiCAD). I did not redo the whole board as it would be a rather waste of time, hence I deleted the auto placed footprints in the Lapse recording and redid placing each switch one by one manually : ).
+<br>
+![](https://fabricate.hackclub-assets.com/fe22eb6dc067c2f7a218b15c9b607b8f391ddae4c925fc0a7f7f2434772aa7b7/image-png/image.png)
+
+https://lapse.hackclub.com/timelapse/7f8cbzmHf8X8
+https://lapse.hackclub.com/timelapse/bKwCysUsfjL7
+<br>
+I have kept it under unlisted, if it isn't visible or trouble opening, please DM me on the instructions / how to fix it as its my first time using Lapse. sorry : (
+<br>
+Thank you
+Hacky Christmas!
+
+**Total time spent: 1h**
